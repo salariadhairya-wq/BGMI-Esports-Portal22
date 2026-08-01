@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Panel | Orbital X Akatsuki Esport</title>
+
+<link rel="icon" href="assets/favicon.ico">
+
+<link rel="stylesheet" href="css/admin.css">
+
+</head>
+
+
+<body>
+
+
+<div class="admin-container">
+
+
+<img src="images/logo.png" class="logo">
+
+
+<h1>
+Admin Panel
+</h1>
+
+
+<p>
+Orbital X Akatsuki Esport Management
+</p>
+
+
+
+<div id="loginBox">
+
+
+<input 
+type="password"
+id="adminPassword"
+placeholder="Enter Admin Password"
+>
+
+
+
+<button onclick="adminLogin()">
+
+ENTER ADMIN PANEL
+
+</button>
+
+
+
+</div>
+
+
+
+
+<div id="adminPanel" style="display:none;">
+
+
+
+<h2>
+Welcome Admin 🔥
+</h2>
+
+
+
+<div class="admin-card">
+
+
+<h3>
+Tournament Status
+</h3>
+
+
+<p>
+Orbital Free Scrims : COMING SOON
+</p>
+
+
+<p>
+Orbital Paid Scrims : COMING SOON
+</p>
+
+
+
+</div>
+
+
+
+
+<div class="admin-card">
+
+
+<h3>
+Registered Teams
+</h3>
+
+
+<p id="teamData">
+
+No registrations yet
+
+</p>
+
+
+
+</div>
+
+
+
+<button onclick="logoutAdmin()">
+
+Logout
+
+</button>
+
+
+
+</div>
+
+
+
+
+<a href="dashboard.html">
+
+Back To Dashboard
+
+</a>
+
+
+
+</div>
+
+
+
+<script src="js/admin.js"></script>
+
+
+</body>
+
+</html>
